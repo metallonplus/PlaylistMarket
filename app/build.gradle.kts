@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.praktikum.playlistmaker2"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.praktikum.playlistmaker2"
